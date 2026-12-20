@@ -1,5 +1,5 @@
 {
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "Peer-to-peer mesh that routes LLM requests across your machines behind one OpenAI-compatible API.",
     "homepage": "https://github.com/will-bates11/infermesh",
     "license": "MIT",
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/will-bates11/infermesh/releases/download/v0.1.1/infermesh-windows-x86_64.zip",
-            "hash": "f6ca68bf48094127d1b2edda7c81a0a3cb5e601b34fbff599fb47b26d90451ba"
+            "url": "https://github.com/will-bates11/infermesh/releases/download/v0.1.2/infermesh-windows-x86_64.zip",
+            "hash": "14d2e7278db692930904d480f0b9314072ffa218aa0002a3a5edfc82e4c1e0af"
         }
     },
     "bin": "infermesh.exe",
